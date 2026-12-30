@@ -1,14 +1,13 @@
 .data-freshness {
-  border-left: 4px solid #2471a3;
-  background: #edf5fa;
-  color: #243746;
-  padding: 1rem 1.25rem;
-  margin-bottom: 1.5rem;
-  border-radius: 4px;
+  margin-top: 2.5rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1.75rem;
+  color: var(--muted);
+  font-size: .88rem;
   line-height: 1.6;
   overflow-wrap: anywhere;
 }
-.data-freshness p + p { margin-top: 0.35rem; }
-.data-freshness a { color: #165b89; text-decoration: underline; }
-.data-freshness details { margin-top: 0.5rem; }
-.data-freshness summary { cursor: pointer; }
+.data-freshness h2 { color: var(--ink); font-size: 1.25rem; margin-bottom: 1rem; }
+.data-freshness strong { color: var(--ink); }
+.data-freshness p + p, .data-freshness details { margin-top: .35rem; }
+.data-freshness details + p { margin-top: 1rem; }

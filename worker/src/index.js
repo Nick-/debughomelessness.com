@@ -1,5 +1,6 @@
 import functionalZeroAchievements from './functional-zero-achievements.js';
 import { collectTraffic, pruneTraffic } from './traffic.js';
+import { readBrowardBrief, refreshBrowardBrief } from './broward-brief.js';
 
 const json = (body, status = 200) => Response.json(body, {
   status,
@@ -27,6 +28,7 @@ async function api(request, env, path, url) {
     return new Response(null, { status: 405, headers: { Allow: 'GET, HEAD' } });
   }
   if (path === '/api/functional-zero/achievements') return json(functionalZeroAchievements);
+  if (path === '/api/broward/brief') return json(await readBrowardBrief(env.DB));
   if (!env.DB) throw new HttpError(503, 'Database is not configured');
   const all = async (sql, ...args) => (await env.DB.prepare(sql).bind(...args).all()).results;
   const one = async (sql, ...args) => env.DB.prepare(sql).bind(...args).first();
@@ -115,5 +117,6 @@ export default {
   },
   async scheduled(controller, env, ctx) {
     ctx.waitUntil(pruneTraffic(env));
+    ctx.waitUntil(refreshBrowardBrief(env, controller.scheduledTime));
   },
 };

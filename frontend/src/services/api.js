@@ -10,6 +10,7 @@ const api = axios.create({
 })
 
 export const getDataStatus = async () => (await api.get('/api/data-status')).data
+export const getBrowardBrief = async signal => (await api.get('/api/broward/brief', { signal })).data
 
 // CoC API calls
 export const getCocs = async () => {

@@ -82,11 +82,11 @@ const CoCDetail = () => {
             <CartesianGrid strokeDasharray="3 3" />
             <XAxis dataKey="year" />
             <YAxis />
-            <Tooltip />
+            <Tooltip contentStyle={{ background: 'var(--raised)', borderColor: 'var(--edge)' }} />
             <Legend />
-            <Line type="linear" dataKey="homeless" name="PIT count" connectNulls={false} stroke="#3498db" strokeWidth={2} />
-            <Line type="linear" dataKey="sheltered" name="Sheltered" connectNulls={false} stroke="#24824b" />
-            <Line type="linear" dataKey="unsheltered" name="Unsheltered" connectNulls={false} stroke="#a54c21" />
+            <Line type="linear" dataKey="homeless" name="PIT count" connectNulls={false} stroke="var(--mint)" strokeWidth={2} />
+            <Line type="linear" dataKey="sheltered" name="Sheltered" connectNulls={false} stroke="#8bacff" />
+            <Line type="linear" dataKey="unsheltered" name="Unsheltered" connectNulls={false} stroke="#ffb269" />
           </LineChart>
         </ResponsiveContainer>}
       </div>

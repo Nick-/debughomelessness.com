@@ -23,6 +23,7 @@ export default function DataFreshness() {
     timeZone: 'America/New_York', timeZoneName: 'short',
   })
   return <aside className="data-freshness" aria-label="Data source and update schedule">
+    <h2>Data sources and updates</h2>
     {data && <><p><strong>HUD PIT data: {data.first_year}–{data.latest_year}.</strong> Latest count: January {data.latest_year}.
       {' '}Published by HUD: {data.source_published}. Last imported: <time dateTime={data.imported_at}>{imported(data.imported_at)}</time>.</p>
     <p><strong>Next expected dataset: January {data.next_expected_year} counts.</strong>{' '}

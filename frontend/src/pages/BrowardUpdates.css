@@ -1,0 +1,222 @@
+.broward-brief {
+  --broward-ink: var(--ink);
+  --broward-muted: var(--muted);
+  --broward-rule: var(--line);
+  --broward-accent: var(--mint);
+  max-width: 1160px;
+  margin-inline: auto;
+  color: var(--broward-ink);
+  line-height: 1.55;
+}
+
+.broward-brief a {
+  color: var(--broward-accent);
+  font-weight: 650;
+  text-underline-offset: 0.2em;
+}
+
+.broward-brief a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.broward-hero {
+  padding: 3rem 0 1.9rem;
+  border-bottom: 1px solid var(--broward-rule);
+}
+
+.broward-hero h1 {
+  margin: 0.25rem 0 0.55rem;
+  font-size: clamp(2.25rem, 5.5vw, 4.3rem);
+  letter-spacing: -.035em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.broward-hero > p:last-child {
+  color: var(--broward-muted);
+  font-size: 1.12rem;
+}
+
+.broward-location {
+  color: var(--broward-accent);
+  font-weight: 700;
+}
+
+.broward-brief-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: 1.25rem;
+  margin: 1.5rem 0 2.4rem;
+}
+
+.broward-summary,
+.broward-countdown {
+  padding: clamp(1rem, 3vw, 1.8rem);
+  border: 1px solid var(--broward-rule);
+  border-radius: 6px;
+}
+
+.broward-summary {
+  background: var(--panel);
+}
+
+.broward-summary h2,
+.broward-countdown h2 {
+  font-size: 1.16rem;
+  line-height: 1.3;
+}
+
+.broward-summary-text {
+  margin: 0.8rem 0 1.2rem;
+  font-size: clamp(1.1rem, 2vw, 1.28rem);
+  line-height: 1.65;
+}
+
+.broward-meta {
+  color: var(--broward-muted);
+  font-size: 0.875rem;
+}
+
+.broward-countdown {
+  background: var(--tint);
+  border-color: var(--tint);
+  color: white;
+}
+
+.broward-countdown a {
+  color: var(--mint);
+  font-size: 0.9rem;
+}
+
+.broward-release-status {
+  margin-top: 0.25rem;
+  color: #d4e8df;
+  font-size: 0.875rem;
+}
+
+.broward-release-status a {
+  font-size: inherit;
+}
+
+.broward-countdown-target {
+  margin: 1rem 0 0.85rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid #42675a;
+  color: #d4e8df;
+  font-size: 0.875rem;
+}
+
+.broward-countdown-target h3 {
+  margin: 0.12rem 0;
+  color: white;
+  font-size: 1.14rem;
+}
+
+.broward-clock {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin-bottom: 0.8rem;
+}
+
+.broward-clock > div {
+  padding: 0.5rem 0.12rem;
+  border-radius: 6px;
+  background: var(--bg);
+  text-align: center;
+}
+
+.broward-clock strong,
+.broward-clock span {
+  display: block;
+}
+
+.broward-clock strong {
+  font-family: var(--mono);
+  color: var(--mint);
+  font-size: clamp(1.3rem, 3.1vw, 2rem);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.16;
+}
+
+.broward-clock span {
+  color: #d4e8df;
+  font-size: 0.72rem;
+}
+
+.broward-activity-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--broward-rule);
+}
+
+.broward-activity-heading h2 {
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  letter-spacing: -0.03em;
+}
+
+.broward-records {
+  list-style: none;
+}
+
+.broward-records li {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1.3rem 0;
+  border-bottom: 1px solid var(--broward-rule);
+}
+
+.broward-record-date {
+  color: var(--broward-muted);
+  font-size: 0.875rem;
+}
+
+.broward-record-date time {
+  color: var(--broward-ink);
+  font-weight: 700;
+}
+
+.broward-record-content h3 {
+  margin: 0.14rem 0 0.35rem;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+
+.broward-record-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.2rem;
+  margin-top: 0.55rem;
+  font-size: 0.875rem;
+}
+
+.broward-data-link {
+  display: inline-block;
+  margin-top: 1.4rem;
+}
+
+@media (max-width: 760px) {
+  .broward-brief-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .broward-records li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.35rem;
+  }
+
+  .broward-record-date {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.75rem;
+  }
+}

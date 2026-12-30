@@ -30,6 +30,22 @@ GET /health
 Returns API health status.
 The Worker also checks that the D1 schema is accessible and returns 503 if it is not.
 
+### Broward legislative briefing
+
+```
+GET /api/broward/brief
+```
+
+Returns an AI summary and dated `updates` with each governing body, document type,
+and official source link. After the first daily feed check, `checkedAt` holds the
+UTC check time and `agendaLinks` maps tracked publication records by
+`agency/YYYY-MM-DD`. The initial response uses the reviewed snapshot bundled
+with the site. The scheduled Worker checks Broward County and Fort Lauderdale
+commission records, using Workers AI when the underlying briefing sources change.
+The `/broward-updates` page calculates agenda posting deadlines from verified
+meeting times and Broward County Charter section 1.07. Meeting notices and the
+reviewed snapshot are maintained in `frontend/src/services/broward-brief.json`.
+
 ### Continuums of Care (CoC)
 
 #### Get All CoCs

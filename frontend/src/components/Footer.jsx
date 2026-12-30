@@ -1,12 +1,16 @@
 import React from 'react'
 import { analytics } from '../services/analytics.js'
 import DiscordLink from './DiscordLink'
+import Brand from './Brand'
 import './Footer.css'
 
 const Footer = () => (
   <footer className="site-footer">
     <div className="site-footer-container">
-      <span>Homelessness KPI Tracker</span>
+      <div className="footer-mission">
+        <Brand />
+        <p>We make homelessness data public so communities can track progress toward functional zero.</p>
+      </div>
       <DiscordLink />
       {!analytics.storageAvailable ? (
         <span role="status">Analytics disabled: browser storage unavailable.</span>

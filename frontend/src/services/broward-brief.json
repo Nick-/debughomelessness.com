@@ -1,0 +1,107 @@
+{
+  "reviewedOn": "2026-12-30",
+  "summary": "Broward commissioners authorized raising the cap on a senior eviction-prevention agreement from $100,000 to $150,000 and amended the rules for the county’s Homeless Continuum of Care Board. The Broward Housing Council’s December agenda included a Continuum of Care report and a proposed 2027 work program. In Fort Lauderdale, commissioners approved an appointment waiver for a Homeless Advisory Board member.",
+  "updates": [
+    {
+      "id": "fort-lauderdale-hac-2026-12-10",
+      "date": "2026-12-10",
+      "body": "City of Fort Lauderdale",
+      "type": "Meeting notice",
+      "title": "Homeless Advisory Committee meeting",
+      "detail": "The city calendared a two-hour meeting of its Homeless Advisory Committee. The notice gives the meeting time and location.",
+      "sourceLabel": "City meeting notice",
+      "sourceUrl": "https://www.fortlauderdale.gov/Government/Departments/City-Clerks-Office/Upcoming-Public-Meetings/Homeless-Advisory-Committee-HAC-Meeting"
+    },
+    {
+      "id": "broward/26-1526",
+      "date": "2026-12-08",
+      "body": "Broward County Commission",
+      "type": "Draft action record",
+      "title": "Senior eviction-prevention agreement",
+      "detail": "The draft action record shows an 8–0 vote authorizing the county administrator to execute an amendment that raises the legal-aid agreement cap from $100,000 to $150,000. The agreement covers eviction prevention for people age 60 or older and their families at imminent risk of homelessness.",
+      "sourceLabel": "County action record · item 21",
+      "sourceUrl": "https://webapi.legistar.com/v1/broward/events/1240/EventItems?MinutesNote=1&%24filter=EventItemId%20eq%2092792",
+      "documentUrl": "https://broward.legistar.com/LegislationDetail.aspx?FullText=1&GUID=3AB3765C-3113-4990-9122-E2B81B35871D&ID=8331145",
+      "documentLabel": "Legislative file 26-1526"
+    },
+    {
+      "id": "broward/26-1614",
+      "date": "2026-12-08",
+      "body": "Broward County Commission",
+      "type": "Draft action record",
+      "title": "Continuum of Care Board rules amended",
+      "detail": "The draft action record shows a 9–0 vote for Resolution 2026-495. It amends administrative-code section 12.153, which governs Broward’s Homeless Continuum of Care Board, along with sections governing two other county bodies.",
+      "sourceLabel": "County action record · item 96",
+      "sourceUrl": "https://webapi.legistar.com/v1/broward/events/1240/EventItems?MinutesNote=1&%24filter=EventItemId%20eq%2092893",
+      "documentUrl": "https://broward.legistar.com/LegislationDetail.aspx?FullText=1&GUID=E35B067F-7C3C-4DB5-B420-1E4BC4AE0550&ID=8331192",
+      "documentLabel": "Legislative file 26-1614"
+    },
+    {
+      "id": "broward-housing-council-2026-12-04",
+      "date": "2026-12-04",
+      "body": "Broward Housing Council",
+      "type": "Agenda packet",
+      "title": "Continuum of Care report and proposed 2027 work program",
+      "detail": "The agenda included a report from the Continuum of Care Advisory Board and consideration of a proposed work program. The packet also contains draft minutes from the August 28 meeting.",
+      "sourceLabel": "Council agenda and attached minutes",
+      "sourceUrl": "https://broward.granicus.com/DocumentViewer.php?file=broward_b2135d994555f80506e38bfd24b3d137.pdf&view=1#page=1"
+    },
+    {
+      "id": "fortlauderdale/26-1168",
+      "date": "2026-12-02",
+      "body": "Fort Lauderdale City Commission",
+      "type": "Action summary",
+      "title": "Homeless Advisory Board appointment waiver",
+      "detail": "After a public hearing, the City Commission adopted a conflict-of-interest waiver allowing Garry Smyth to serve on the Homeless Advisory Board.",
+      "sourceLabel": "City meeting record · item PH-1",
+      "sourceUrl": "https://fortlauderdale.legistar.com/MeetingDetail.aspx?GUID=1A3DE486-0E4A-4646-9F7B-8CB47B6B2DBF&ID=1339160&Options=&Search=",
+      "documentUrl": "https://fortlauderdale.legistar.com/LegislationDetail.aspx?GUID=58FDEAD9-D1A6-4FB0-9429-4B02C10EC706&ID=8331685&Options=&Search=",
+      "documentLabel": "Legislative file 26-1168"
+    }
+  ],
+  "agendaPostingHours": 48,
+  "agendaRuleUrl": "https://www.broward.org/Charter/Documents/AT202595422_Digital.pdf#page=11",
+  "fortLauderdaleAgendaInfoUrl": "https://www.fortlauderdale.gov/Government/City-Commission-Meetings/Commission-Meeting-Agenda-Information",
+  "calendarUrl": "https://www.broward.org/meetings/Calendar",
+  "archives": [
+    { "title": "County archives", "url": "https://broward.legistar.com/Calendar.aspx" },
+    { "title": "Fort Lauderdale archives", "url": "https://fortlauderdale.legistar.com/Calendar.aspx" }
+  ],
+  "meetings": [
+    {
+      "title": "Fort Lauderdale City Commission",
+      "at": "2027-01-05T18:00:00-05:00",
+      "agency": "fortlauderdale",
+      "url": "https://www.fortlauderdale.gov/Government/Departments/City-Clerks-Office/Upcoming-Public-Meetings/City-Commission-Regular-Meeting-1-5-2027"
+    },
+    {
+      "title": "Fort Lauderdale City Commission",
+      "at": "2027-01-19T18:00:00-05:00",
+      "agency": "fortlauderdale",
+      "url": "https://www.fortlauderdale.gov/Government/Departments/City-Clerks-Office/Upcoming-Public-Meetings/City-Commission-Regular-Meeting-9152026"
+    },
+    {
+      "title": "Broward County Commission",
+      "at": "2027-01-26T10:00:00-05:00",
+      "agency": "broward",
+      "url": "https://broward.granicus.com/ViewPublisher.php?view_id=19"
+    },
+    {
+      "title": "Broward County Commission",
+      "at": "2027-02-09T10:00:00-05:00",
+      "agency": "broward",
+      "url": "https://broward.granicus.com/ViewPublisher.php?view_id=19"
+    },
+    {
+      "title": "Broward County Commission",
+      "at": "2027-02-25T10:00:00-05:00",
+      "agency": "broward",
+      "url": "https://broward.granicus.com/ViewPublisher.php?view_id=19"
+    },
+    {
+      "title": "Broward Housing Council",
+      "at": "2027-02-26T10:00:00-05:00",
+      "url": "https://broward.granicus.com/DocumentViewer.php?file=broward_b2135d994555f80506e38bfd24b3d137.pdf&view=1#page=1"
+    }
+  ]
+}

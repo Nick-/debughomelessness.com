@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { validateShelterData } from '../frontend/src/services/shelter-data.js';
 
 const base = process.argv[2] || 'https://debughomelessness.com';
-for (const path of ['/health', '/api/data-status', '/api/coc/', '/api/metrics/', '/api/metrics/pit/latest', '/api/functional-zero/', '/api/functional-zero/achievements', '/api/not-a-route', '/data/coc-boundaries.json', '/data/shelter-locations.json', '/', '/functional-zero', '/coc/unknown']) {
+for (const path of ['/health', '/api/data-status', '/api/coc/', '/api/metrics/', '/api/metrics/pit/latest', '/api/functional-zero/', '/api/functional-zero/achievements', '/api/broward/brief', '/api/not-a-route', '/data/coc-boundaries.json', '/data/shelter-locations.json', '/', '/functional-zero', '/coc/unknown', '/broward-updates']) {
   const response = await fetch(new URL(path, base), { signal: AbortSignal.timeout(15000) });
   assert.equal(response.status, path === '/api/not-a-route' ? 404 : 200, path);
   if (path === '/data/shelter-locations.json') {
@@ -22,6 +22,10 @@ for (const path of ['/health', '/api/data-status', '/api/coc/', '/api/metrics/',
     const body = await response.json();
     if (path === '/health') assert.equal(body.status, 'healthy');
     else if (path === '/api/data-status') assert.ok(Array.isArray(body.datasets));
+    else if (path === '/api/broward/brief') {
+      assert.ok(body.summary.length > 0 && body.updates.length > 0);
+      assert.ok(body.updates.every(record => record.sourceUrl.startsWith('https://')));
+    }
     else if (path === '/api/functional-zero/achievements') {
       assert.equal(body.designation, 'historical');
       assert.equal(body.communities.length, 14);

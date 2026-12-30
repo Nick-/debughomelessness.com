@@ -17,14 +17,14 @@ const views = {
   Guam: [[13.1, 144.5], [13.7, 145.1]],
 }
 const bands = [
-  { max: 500, color: '#d7eaf5', label: '0–499' },
-  { max: 2000, color: '#8ec5e3', label: '500–1,999' },
-  { max: 5000, color: '#4198c6', label: '2,000–4,999' },
-  { max: 10000, color: '#186891', label: '5,000–9,999' },
-  { max: Infinity, color: '#0d3c59', label: '10,000+' },
+  { max: 500, color: '#163c3d', label: '0–499' },
+  { max: 2000, color: '#166257', label: '500–1,999' },
+  { max: 5000, color: '#139775', label: '2,000–4,999' },
+  { max: 10000, color: '#19d697', label: '5,000–9,999' },
+  { max: Infinity, color: '#a4ffcf', label: '10,000+' },
 ]
 const count = value => value?.toLocaleString() ?? 'Not available'
-const color = value => value == null ? '#e5e7eb' : bands.find(band => value < band.max).color
+const color = value => value == null ? '#536063' : bands.find(band => value < band.max).color
 
 function MapView({ selectedFeature, region, reset }) {
   const map = useMap()
@@ -117,8 +117,8 @@ export default function CoCMap({ cocs, year }) {
   function style(feature) {
     const coc = byId.get(feature.properties.coc_id)
     const active = coc?.coc_id === selectedId
-    return { color: active ? '#f59e0b' : '#47677c', weight: active ? 3 : 1,
-      fillColor: color(coc?.homeless), fillOpacity: active ? (showShelters ? 0.12 : 0.65) : 0.45 }
+    return { color: active ? '#f59e0b' : '#619388', weight: active ? 3 : 1,
+      fillColor: color(coc?.homeless), fillOpacity: active ? (showShelters ? 0.12 : 0.75) : 0.76 }
   }
 
   useEffect(() => {

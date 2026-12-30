@@ -19,14 +19,28 @@ function fixture() {
     VALUES ('TEST-001', 'not_achieved', 40, 30, '2020-01-01'),
     ('TEST-001', 'functional_zero', 20, 30, '2024-01-01');`);
   const env = {
-    DB: { prepare(sql) { return { bind(...args) {
-      return { async all() { return { results: db.prepare(sql).all(...args) }; },
-        async first() { return db.prepare(sql).get(...args) ?? null; } };
-    } }; } },
+    DB: { prepare(sql) {
+      const bind = (...args) => ({ async all() { return { results: db.prepare(sql).all(...args) }; },
+        async first() { return db.prepare(sql).get(...args) ?? null; } });
+      return { ...bind(), bind };
+    } },
     ASSETS: { fetch() { return new Response('<div id="root"></div>', { headers: { 'content-type': 'text/html' } }); } },
   };
   return { db, env, request: (path, method = 'GET') => worker.fetch(new Request(`https://example.test${path}`, { method }), env) };
 }
+
+test('Broward briefing starts with sourced records and serves a saved refresh', async t => {
+  const f = fixture(); t.after(() => f.db.close());
+  const initial = await (await f.request('/api/broward/brief')).json();
+  assert.ok(initial.summary && initial.updates.every(item => item.sourceUrl.startsWith('https://')));
+  assert.equal(initial.checkedAt, undefined);
+  const checkedAt = '2026-12-30T08:17:00.000Z';
+  const brief = { summary: 'Updated briefing', updates: initial.updates, agendaLinks: {} };
+  f.db.prepare('INSERT INTO broward_brief VALUES (1, ?, ?, ?)').run(checkedAt, 'test-sources', JSON.stringify(brief));
+  assert.deepEqual(await (await f.request('/api/broward/brief')).json(), { ...brief, checkedAt });
+  assert.equal((await f.request('/api/broward/brief', 'HEAD')).status, 200);
+  assert.equal((await f.request('/api/broward/brief', 'POST')).status, 405);
+});
 
 test('D1 schema and API return data, filter years, and choose the latest assessment', async t => {
   const f = fixture(); t.after(() => f.db.close());
